@@ -1,0 +1,11 @@
+[project]
+name = "rag-eval"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["anthropic>=2.25"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false

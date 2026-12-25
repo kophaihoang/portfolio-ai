@@ -1,0 +1,14 @@
+{"q": "Tôi được đổi trả trong bao nhiêu ngày?", "source": "doi-tra.md", "must_contain": "7 ngày"}
+{"q": "hang bi vo khi nhan thi lam sao", "source": "doi-tra.md", "must_contain": "gửi bù"}
+{"q": "Bao lâu thì nhận được tiền hoàn?", "source": "doi-tra.md", "must_contain": "3 đến 5 ngày làm việc"}
+{"q": "Đồ khắc tên có trả lại được không?", "source": "doi-tra.md", "must_contain": "khắc tên"}
+{"q": "Phí ship đi Hà Nội bao nhiêu?", "source": "van-chuyen.md", "must_contain": "35.000đ"}
+{"q": "Đơn bao nhiêu thì được freeship?", "source": "van-chuyen.md", "must_contain": "Miễn phí vận chuyển"}
+{"q": "giao hoa toc mat bao lau", "source": "van-chuyen.md", "must_contain": "2 giờ"}
+{"q": "Có được kiểm tra hàng trước khi trả tiền không?", "source": "van-chuyen.md", "must_contain": "mở kiện"}
+{"q": "Ly bị rạn men có được bảo hành không?", "source": "bao-hanh.md", "must_contain": "12 tháng"}
+{"q": "Bỏ vào lò vi sóng được không?", "source": "bao-hanh.md", "must_contain": "lò vi sóng"}
+{"q": "Mua COD có cần đặt cọc không?", "source": "thanh-toan.md", "must_contain": "30%"}
+{"q": "xuat hoa don do duoc khong", "source": "thanh-toan.md", "must_contain": "hoá đơn VAT"}
+{"q": "Mua 100 cái thì giảm bao nhiêu?", "source": "thanh-toan.md", "must_contain": "15%"}
+{"q": "Dùng 2 mã giảm giá cùng lúc được không?", "source": "thanh-toan.md", "must_contain": "một mã"}
